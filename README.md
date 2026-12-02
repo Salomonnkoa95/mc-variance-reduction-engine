@@ -143,7 +143,11 @@ Un développement de Taylor à l'ordre 3 montre que la différence centrée a un
 \frac{V(S_0 + h) - V(S_0 - h)}{2h} = V'(S_0) + \frac{h^2}{6}V'''(S_0) + O(h^4).
 ```
 
-Avec deux tirages **indépendants**, $`\mathrm{Var}(\hat{\Delta}) = \dfrac{\mathrm{Var}(\hat{V}_+) + \mathrm{Var}(\hat{V}_-)}{4h^2} = O\!\left(\dfrac{1}{N h^2}\right)`$, qui explose quand $`h \to 0`$.
+Avec deux tirages **indépendants**, la variance de l'estimateur explose quand $`h \to 0`$ :
+
+```math
+\mathrm{Var}(\hat{\Delta}) = \frac{\mathrm{Var}(\hat{V}_+) + \mathrm{Var}(\hat{V}_-)}{4h^2} = O\left(\frac{1}{N h^2}\right).
+```
 
 Avec les **CRN**, la même matrice $`Z`$ sert à tous les prix perturbés. Comme $`\mathrm{Var}(A - B) = \mathrm{Var}(A) + \mathrm{Var}(B) - 2\,\mathrm{Cov}(A,B)`$ et que $`\hat{V}_+`$, $`\hat{V}_-`$ sont presque parfaitement corrélés, le bruit s'annule dans la différence. Un test unitaire vérifie que la variance du Delta est divisée par plus de 100 par rapport à des tirages indépendants.
 
