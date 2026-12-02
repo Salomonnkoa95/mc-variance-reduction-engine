@@ -1,0 +1,16 @@
+
+=== Call asiatique arithmétique — N = 100 000 ===
+Méthode                   Prix   Erreur std   Largeur IC95   Facteur VR
+-----------------------------------------------------------------------
+Standard MC             5.7932      0.02541        0.09960         1.00
+Antithetic MC           5.7914      0.01748        0.06854         2.11
+Control Variate MC      5.7785      0.01370        0.05370         3.44
+
+=== Greeks du Call européen (différences finies + CRN) ===
+Greek       MC + CRN   Black-Scholes       Écart
+------------------------------------------------
+Delta        0.63961         0.63683     0.00278
+Gamma        0.02089         0.01876     0.00213
+Vega        37.98991        37.52403     0.46588
+
+Graphique sauvegardé : assets/convergence_analysis.png
